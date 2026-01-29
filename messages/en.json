@@ -1,0 +1,35 @@
+{
+  "home": {
+    "content": "Elevate your academic journey with university-level English courses designed for modern scholars and global excellence",
+    "contentButtonPrimary": "Start Learning",
+    "contentButtonSecond": "View Curriculum",
+    "description": "Join 15,000+ university students worldwide ",
+    "title": "Master English with ",
+    "titleHighlight": "Confidence "
+  },
+  "nav": {
+    "community": "Community",
+    "help": "Help",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "about": "About"
+  },
+  "admin": {
+    "sidebar": {
+      "dashboard": "Dashboard",
+      "users": "Users",
+      "reports": "Reports",
+      "settings": "Settings",
+      "logout": "Logout"
+    }
+  },
+  "user": {
+    "sidebar": {
+      "dashboard": "Dashboard",
+      "courses": "My Courses",
+      "profile": "Profile",
+      "settings": "Settings",
+      "logout": "Logout"
+    }
+  }
+}

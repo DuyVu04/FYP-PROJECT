@@ -1,0 +1,35 @@
+{
+  "home": {
+    "content": "Nâng cao hành trình học tập của bạn với các khóa học tiếng Anh cấp đại học được thiết kế cho các học giả hiện đại và sự xuất sắc toàn cầu",
+    "contentButtonPrimary": "Bắt đầu học",
+    "contentButtonSecond": "Xem Chương trình giảng dạy",
+    "description": "Tham gia cùng 15,000+ sinh viên đại học trên toàn thế giới",
+    "title": "Làm chủ tiếng Anh với ",
+    "titleHighlight": "Sự tự tin"
+  },
+  "nav": {
+    "community": "Cộng đồng",
+    "help": "Giúp đỡ",
+    "signIn": "Đăng Nhập",
+    "signUp": "Đăng ký",
+    "about": "Giới thiệu"
+  },
+  "admin": {
+    "sidebar": {
+      "dashboard": "Bảng điều khiển",
+      "users": "Người dùng",
+      "reports": "Báo cáo",
+      "settings": "Cài đặt",
+      "logout": "Đăng xuất"
+    }
+  },
+  "user": {
+    "sidebar": {
+      "dashboard": "Bảng điều khiển",
+      "courses": "Khóa học của tôi",
+      "profile": "Hồ sơ",
+      "settings": "Cài đặt",
+      "logout": "Đăng xuất"
+    }
+  }
+}
